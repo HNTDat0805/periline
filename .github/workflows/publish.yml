@@ -7,8 +7,10 @@ on:
   workflow_dispatch:
 
 jobs:
-  publish:
+  package:
     runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.meta.outputs.version }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -17,6 +19,10 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: "20"
+
+      - name: Read extension version
+        id: meta
+        run: echo "version=$(node -p \"require('./package.json').version\")" >> "$GITHUB_OUTPUT"
 
       - name: Package VSIX
         run: npx --yes @vscode/vsce package --no-dependencies
@@ -27,23 +33,59 @@ jobs:
           name: periline-vsix
           path: "*.vsix"
 
+  publish-ovsx:
+    needs: package
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download VSIX artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: periline-vsix
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
       - name: Publish to Open VSX
         env:
           OVSX_PAT: ${{ secrets.OVSX_PAT }}
         run: |
-          if [ -n "$OVSX_PAT" ]; then
-            npx --yes ovsx create-namespace hntdat0805 -p "$OVSX_PAT" || true
-            npx --yes ovsx publish *.vsix -p "$OVSX_PAT"
-          else
+          if [ -z "$OVSX_PAT" ]; then
             echo "OVSX_PAT secret not set; skipping Open VSX publish."
+            exit 0
           fi
+          npx --yes ovsx create-namespace hntdat0805 -p "$OVSX_PAT" || true
+          OUTPUT=$(npx --yes ovsx publish *.vsix -p "$OVSX_PAT" 2>&1) || STATUS=$?
+          echo "$OUTPUT"
+          if [ "${STATUS:-0}" -ne 0 ]; then
+            if echo "$OUTPUT" | grep -qi "already published"; then
+              echo "Version already published on Open VSX; skipping."
+              exit 0
+            fi
+            exit "$STATUS"
+          fi
+
+  publish-vscode:
+    needs: package
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download VSIX artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: periline-vsix
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
 
       - name: Publish to VS Code Marketplace
         env:
           VSCE_PAT: ${{ secrets.VSCE_PAT }}
         run: |
-          if [ -n "$VSCE_PAT" ]; then
-            npx --yes @vscode/vsce publish --packagePath *.vsix -p "$VSCE_PAT"
-          else
+          if [ -z "$VSCE_PAT" ]; then
             echo "VSCE_PAT secret not set; skipping VS Code Marketplace publish."
+            exit 0
           fi
+          npx --yes @vscode/vsce publish --packagePath *.vsix --skip-duplicate -p "$VSCE_PAT"

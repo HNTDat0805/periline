@@ -1,5 +1,6 @@
+*.vsix
+*.bak
 .DS_Store
 Thumbs.db
-*.bak
+node_modules/
 __pycache__/
-

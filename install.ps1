@@ -5,8 +5,9 @@ param(
 
 $ErrorActionPreference = "Stop"
 $RepoRoot = Split-Path -Parent $MyInvocation.MyCommand.Path
-$VsixPath = Join-Path $RepoRoot "icon-theme\periline-icons-2.1.0.vsix"
-$ThemeSettingsPath = Join-Path $RepoRoot "ide\settings.theme.json"
+$Pkg = Get-Content -Raw -Encoding UTF8 -Path (Join-Path $RepoRoot "package.json") | ConvertFrom-Json
+$VsixName = "$($Pkg.name)-$($Pkg.version).vsix"
+$VsixPath = Join-Path $RepoRoot $VsixName
 $PluginSourcePath = Join-Path $RepoRoot "antigravity-theme-plugin\periline"
 
 if ($Target -eq "antigravity") {
@@ -19,10 +20,20 @@ if ($Target -eq "antigravity") {
     $Label = "Visual Studio Code"
 }
 
-Write-Host "==> Installing Periline Icons v2.1.0 into $Label..." -ForegroundColor Cyan
 if (-not (Test-Path $VsixPath)) {
-    throw "VSIX package not found at: $VsixPath"
+    Write-Host "==> Packaging $VsixName with @vscode/vsce..." -ForegroundColor Cyan
+    Push-Location $RepoRoot
+    try {
+        npx --yes @vscode/vsce package --no-dependencies
+        if ($LASTEXITCODE -ne 0) {
+            throw "Failed to package extension (exit code $LASTEXITCODE)."
+        }
+    } finally {
+        Pop-Location
+    }
 }
+
+Write-Host "==> Installing $($Pkg.publisher).$($Pkg.name) v$($Pkg.version) into $Label..." -ForegroundColor Cyan
 if ($Target -eq "antigravity" -and -not (Test-Path $CliPath)) {
     throw "Antigravity IDE CLI not found at: $CliPath"
 }
@@ -31,13 +42,12 @@ if ($LASTEXITCODE -ne 0) {
     throw "Failed to install VSIX extension (exit code $LASTEXITCODE)."
 }
 
-Write-Host "==> Merging Periline theme & syntax settings into $SettingsPath..." -ForegroundColor Cyan
+Write-Host "==> Activating Periline themes in $SettingsPath..." -ForegroundColor Cyan
 $SettingsDir = Split-Path -Parent $SettingsPath
 if (-not (Test-Path $SettingsDir)) {
     New-Item -ItemType Directory -Force -Path $SettingsDir | Out-Null
 }
 
-$ThemeJson = Get-Content -Raw -Encoding UTF8 -Path $ThemeSettingsPath | ConvertFrom-Json
 if (Test-Path $SettingsPath) {
     Copy-Item -Force -Path $SettingsPath -Destination "$SettingsPath.bak"
     Write-Host "    Backed up existing settings to $SettingsPath.bak" -ForegroundColor DarkGray
@@ -46,11 +56,17 @@ if (Test-Path $SettingsPath) {
     $ExistingJson = [pscustomobject]@{}
 }
 
-foreach ($prop in $ThemeJson.PSObject.Properties) {
-    if ($ExistingJson.PSObject.Properties[$prop.Name]) {
-        $ExistingJson.PSObject.Properties[$prop.Name].Value = $prop.Value
+$DesiredSettings = @{
+    "workbench.colorTheme"       = "Periline"
+    "workbench.iconTheme"        = "periline-file-icons"
+    "workbench.productIconTheme" = "periline-product-icons"
+}
+
+foreach ($entry in $DesiredSettings.GetEnumerator()) {
+    if ($ExistingJson.PSObject.Properties[$entry.Key]) {
+        $ExistingJson.PSObject.Properties[$entry.Key].Value = $entry.Value
     } else {
-        $ExistingJson | Add-Member -NotePropertyName $prop.Name -NotePropertyValue $prop.Value
+        $ExistingJson | Add-Member -NotePropertyName $entry.Key -NotePropertyValue $entry.Value
     }
 }
 
@@ -58,7 +74,7 @@ $Output = $ExistingJson | ConvertTo-Json -Depth 16
 $Utf8NoBom = New-Object System.Text.UTF8Encoding($false)
 [System.IO.File]::WriteAllText($SettingsPath, $Output + "`n", $Utf8NoBom)
 
-if ($Target -eq "antigravity") {
+if ($Target -eq "antigravity" -and (Test-Path $PluginSourcePath)) {
     Write-Host "==> Installing Periline Antigravity Chat/Home theme plugin..." -ForegroundColor Cyan
     $PluginDest = Join-Path $env:USERPROFILE ".gemini\config\plugins\periline"
     if (Test-Path $PluginDest) {

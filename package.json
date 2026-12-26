@@ -1,0 +1,68 @@
+{
+  "name": "periline",
+  "displayName": "Periline",
+  "description": "Periwinkle twilight-indigo dark theme, vibrant Shades of Purple syntax palette, and hybrid Lucide + monoline brand icons in one package.",
+  "publisher": "hntdat0805",
+  "version": "1.0.0",
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark theme",
+    "indigo",
+    "periwinkle",
+    "violet",
+    "icons",
+    "file icons",
+    "product icons",
+    "lucide",
+    "monoline",
+    "periline"
+  ],
+  "galleryBanner": {
+    "color": "#2A2E56",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/HNTDat0805/periline.git"
+  },
+  "homepage": "https://github.com/HNTDat0805/periline#readme",
+  "bugs": {
+    "url": "https://github.com/HNTDat0805/periline/issues"
+  },
+  "scripts": {
+    "package": "vsce package",
+    "publish:vscode": "vsce publish",
+    "publish:ovsx": "ovsx publish"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Periline",
+        "uiTheme": "vs-dark",
+        "path": "./themes/periline-color-theme.json"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "periline-file-icons",
+        "label": "Periline File Icons",
+        "path": "./themes/periline-file-icons.json"
+      }
+    ],
+    "productIconThemes": [
+      {
+        "id": "periline-product-icons",
+        "label": "Periline Icons",
+        "path": "./themes/periline-product-icons.json"
+      }
+    ]
+  }
+}

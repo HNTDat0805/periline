@@ -1,6 +1,6 @@
 # Periline
 
-**Periline** (*Periwinkle + Line*) is an all-in-one theme extension for **Antigravity IDE**, **Visual Studio Code**, **Cursor**, and **VSCodium**. It combines a twilight slate-indigo workbench, *Shades of Purple*-inspired syntax highlighting, and a hybrid **Lucide + monoline brand SVG** icon suite — all in a single extension (`hntdat0805.periline`).
+**Periline** (*Periwinkle + Line*) is an all-in-one theme extension for **Antigravity IDE**, **Visual Studio Code**, **Cursor**, and **VSCodium**. It combines a twilight slate-indigo workbench, *Shades of Purple*-inspired syntax highlighting, and a hybrid **Lucide + monoline brand SVG** icon suite — all in a single extension (`hntdat0805.periline-theme`).
 
 ## What's Included
 
@@ -46,7 +46,7 @@
 
 ### From Marketplace *(after publishing)*
 1. Open **Extensions** (`Ctrl+Shift+X`).
-2. Search for **`Periline`** (`hntdat0805.periline`) and click **Install**.
+2. Search for **`Periline`** (`hntdat0805.periline-theme`) and click **Install**.
 3. Activate all three parts:
    - **Color Theme:** `Ctrl+Shift+P` → `Preferences: Color Theme` → **`Periline`**
    - **File Icon Theme:** `Ctrl+Shift+P` → `Preferences: File Icon Theme` → **`Periline File Icons`**
@@ -71,8 +71,8 @@ cd periline
 3. **Publish via CLI (one-liner):**
    ```powershell
    npx --yes @vscode/vsce package --no-dependencies
-   npx --yes ovsx publish periline-1.0.0.vsix -p "<OVSX_PAT>"
-   npx --yes @vscode/vsce publish --packagePath periline-1.0.0.vsix -p "<VSCE_PAT>"
+   npx --yes ovsx publish periline-theme-1.0.0.vsix -p "<OVSX_PAT>"
+   npx --yes @vscode/vsce publish --packagePath periline-theme-1.0.0.vsix -p "<VSCE_PAT>"
    ```
 4. **Or publish automatically via GitHub Actions:** add `OVSX_PAT` and/or `VSCE_PAT` under **Settings → Secrets and variables → Actions**, then push a tag:
    ```powershell

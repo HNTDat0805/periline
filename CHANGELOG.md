@@ -2,6 +2,11 @@
 
 All notable changes to the **Periline** extension will be documented in this file.
 
+## [1.0.1] - 2026-12-26
+
+### Changed
+- Cleaned up `README.md` to keep only user-facing documentation (removed maintainer publishing instructions).
+
 ## [1.0.0] - 2026-12-26
 
 ### Added

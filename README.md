@@ -44,7 +44,7 @@
 
 ## Installation
 
-### From Marketplace *(after publishing)*
+### From Marketplace
 1. Open **Extensions** (`Ctrl+Shift+X`).
 2. Search for **`Periline`** (`hntdat0805.periline-theme`) and click **Install**.
 3. Activate all three parts:
@@ -59,26 +59,6 @@ cd periline
 .\install.ps1                 # Antigravity IDE
 .\install.ps1 -Target vscode  # Visual Studio Code
 ```
-
----
-
-## Publishing to Marketplaces
-
-1. **Make the GitHub repo public** (recommended so Marketplace repository links resolve publicly).
-2. **Create Publisher & Personal Access Tokens:**
-   - **Open VSX** (Antigravity IDE, Cursor, VSCodium): register namespace `hntdat0805` at [open-vsx.org](https://open-vsx.org/) and create an access token (`OVSX_PAT`).
-   - **VS Code Marketplace**: create publisher `hntdat0805` at [marketplace.visualstudio.com/manage](https://marketplace.visualstudio.com/manage) and generate an Azure DevOps PAT with *Marketplace (Manage)* scope (`VSCE_PAT`).
-3. **Publish via CLI (one-liner):**
-   ```powershell
-   npx --yes @vscode/vsce package --no-dependencies
-   npx --yes ovsx publish periline-theme-1.0.0.vsix -p "<OVSX_PAT>"
-   npx --yes @vscode/vsce publish --packagePath periline-theme-1.0.0.vsix -p "<VSCE_PAT>"
-   ```
-4. **Or publish automatically via GitHub Actions:** add `OVSX_PAT` and/or `VSCE_PAT` under **Settings → Secrets and variables → Actions**, then push a tag:
-   ```powershell
-   git tag v1.0.0
-   git push origin v1.0.0
-   ```
 
 ---
 

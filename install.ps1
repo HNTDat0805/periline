@@ -5,9 +5,9 @@ param(
 
 $ErrorActionPreference = "Stop"
 $RepoRoot = Split-Path -Parent $MyInvocation.MyCommand.Path
-$VsixPath = Join-Path $RepoRoot "icon-theme\obsidian-violet-icons-2.1.0.vsix"
+$VsixPath = Join-Path $RepoRoot "icon-theme\periline-icons-2.1.0.vsix"
 $ThemeSettingsPath = Join-Path $RepoRoot "ide\settings.theme.json"
-$PluginSourcePath = Join-Path $RepoRoot "antigravity-theme-plugin\obsidian-violet"
+$PluginSourcePath = Join-Path $RepoRoot "antigravity-theme-plugin\periline"
 
 if ($Target -eq "antigravity") {
     $CliPath = Join-Path $env:LOCALAPPDATA "Programs\Antigravity IDE\bin\antigravity-ide.cmd"
@@ -19,7 +19,7 @@ if ($Target -eq "antigravity") {
     $Label = "Visual Studio Code"
 }
 
-Write-Host "==> Installing Obsidian Violet Icons v2.1.0 into $Label..." -ForegroundColor Cyan
+Write-Host "==> Installing Periline Icons v2.1.0 into $Label..." -ForegroundColor Cyan
 if (-not (Test-Path $VsixPath)) {
     throw "VSIX package not found at: $VsixPath"
 }
@@ -31,7 +31,7 @@ if ($LASTEXITCODE -ne 0) {
     throw "Failed to install VSIX extension (exit code $LASTEXITCODE)."
 }
 
-Write-Host "==> Merging theme & syntax settings into $SettingsPath..." -ForegroundColor Cyan
+Write-Host "==> Merging Periline theme & syntax settings into $SettingsPath..." -ForegroundColor Cyan
 $SettingsDir = Split-Path -Parent $SettingsPath
 if (-not (Test-Path $SettingsDir)) {
     New-Item -ItemType Directory -Force -Path $SettingsDir | Out-Null
@@ -59,8 +59,8 @@ $Utf8NoBom = New-Object System.Text.UTF8Encoding($false)
 [System.IO.File]::WriteAllText($SettingsPath, $Output + "`n", $Utf8NoBom)
 
 if ($Target -eq "antigravity") {
-    Write-Host "==> Installing Antigravity Chat/Home theme plugin..." -ForegroundColor Cyan
-    $PluginDest = Join-Path $env:USERPROFILE ".gemini\config\plugins\obsidian-violet"
+    Write-Host "==> Installing Periline Antigravity Chat/Home theme plugin..." -ForegroundColor Cyan
+    $PluginDest = Join-Path $env:USERPROFILE ".gemini\config\plugins\periline"
     if (Test-Path $PluginDest) {
         Remove-Item -Recurse -Force -Path $PluginDest
     }
@@ -72,5 +72,5 @@ Write-Host ""
 Write-Host "Done! Next steps:" -ForegroundColor Green
 Write-Host "  1. In $Label, press Ctrl+Shift+P and run 'Developer: Reload Window'."
 if ($Target -eq "antigravity") {
-    Write-Host "  2. In Antigravity Settings > Appearance > Preset (Dark), select 'Obsidian Violet'."
+    Write-Host "  2. In Antigravity Settings > Appearance > Preset (Dark), select 'Periline'."
 }

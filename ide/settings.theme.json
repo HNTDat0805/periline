@@ -1,7 +1,7 @@
 {
     "workbench.colorTheme": "SynthWave84",
-    "workbench.iconTheme": "obsidian-violet-file-icons",
-    "workbench.productIconTheme": "obsidian-violet-icons",
+    "workbench.iconTheme": "periline-file-icons",
+    "workbench.productIconTheme": "periline-icons",
     "workbench.colorCustomizations": {
         "foreground": "#EDF0FF",
         "focusBorder": "#8E84FF",

@@ -1,7 +1,7 @@
 {
   "fonts": [
     {
-      "id": "obsidian-violet-lucide-files",
+      "id": "periline-lucide-files",
       "src": [
         {
           "path": "./lucide.woff",
@@ -17,237 +17,237 @@
     "_file_default": {
       "fontCharacter": "\\e0c0",
       "fontColor": "#B8C0EE",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_config": {
       "fontCharacter": "\\e29a",
       "fontColor": "#C8A6FF",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_env": {
       "fontCharacter": "\\e4a3",
       "fontColor": "#6EE7A8",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_git": {
       "fontCharacter": "\\e0e2",
       "fontColor": "#98A2DB",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_ignore": {
       "fontCharacter": "\\e0bb",
       "fontColor": "#98A2DB",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_yaml": {
       "fontCharacter": "\\e408",
       "fontColor": "#D8B4FE",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_json": {
       "fontCharacter": "\\e36a",
       "fontColor": "#FCD36D",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_package": {
       "fontCharacter": "\\e129",
       "fontColor": "#6EE7A8",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_tsconfig": {
       "fontCharacter": "\\e36a",
       "fontColor": "#7DD3FC",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_lock": {
       "fontCharacter": "\\e10b",
       "fontColor": "#FCD36D",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_notebook": {
       "fontCharacter": "\\e05f",
       "fontColor": "#FDC984",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_shell": {
       "fontCharacter": "\\e20a",
       "fontColor": "#6EE7A8",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_readme": {
       "fontCharacter": "\\e0f9",
       "fontColor": "#8AD4FF",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_markdown": {
       "fontCharacter": "\\e0cc",
       "fontColor": "#8AD4FF",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_text": {
       "fontCharacter": "\\e0cc",
       "fontColor": "#B8C0EE",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_license": {
       "fontCharacter": "\\e04f",
       "fontColor": "#FCD36D",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_database": {
       "fontCharacter": "\\e0ad",
       "fontColor": "#67E8F9",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_image": {
       "fontCharacter": "\\e0f6",
       "fontColor": "#F0ABFC",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_video": {
       "fontCharacter": "\\e0d0",
       "fontColor": "#FDC984",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_audio": {
       "fontCharacter": "\\e122",
       "fontColor": "#F0ABFC",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_font": {
       "fontCharacter": "\\e198",
       "fontColor": "#C4B5FD",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_pdf": {
       "fontCharacter": "\\e0cc",
       "fontColor": "#FF8FA3",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_table": {
       "fontCharacter": "\\e17d",
       "fontColor": "#6EE7A8",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_archive": {
       "fontCharacter": "\\e30d",
       "fontColor": "#FDC984",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_test": {
       "fontCharacter": "\\e0d5",
       "fontColor": "#6EE7A8",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_nix": {
       "fontCharacter": "\\e165",
       "fontColor": "#C4B5FD",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_code_misc": {
       "fontCharacter": "\\e0c3",
       "fontColor": "#A5B4FC",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_folder": {
       "fontCharacter": "\\e0d7",
       "fontColor": "#8E97E8",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_folder_open": {
       "fontCharacter": "\\e247",
       "fontColor": "#A5AEFF",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_root_folder": {
       "fontCharacter": "\\e4c8",
       "fontColor": "#A59CFF",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_root_folder_open": {
       "fontCharacter": "\\e247",
       "fontColor": "#C4B5FD",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_folder_code": {
       "fontCharacter": "\\e5fb",
       "fontColor": "#7DD3FC",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_folder_code_open": {
       "fontCharacter": "\\e247",
       "fontColor": "#93C5FD",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_folder_git": {
       "fontCharacter": "\\e40a",
       "fontColor": "#98A2DB",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_folder_git_open": {
       "fontCharacter": "\\e247",
       "fontColor": "#B8C0EE",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_folder_config": {
       "fontCharacter": "\\e331",
       "fontColor": "#C8A6FF",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_folder_config_open": {
       "fontCharacter": "\\e247",
       "fontColor": "#D8B4FE",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_folder_test": {
       "fontCharacter": "\\e32e",
       "fontColor": "#6EE7A8",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_folder_test_open": {
       "fontCharacter": "\\e247",
       "fontColor": "#86EFAC",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_folder_docs": {
       "fontCharacter": "\\e338",
       "fontColor": "#8AD4FF",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_folder_docs_open": {
       "fontCharacter": "\\e247",
       "fontColor": "#BAE6FD",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_folder_scripts": {
       "fontCharacter": "\\e5fb",
       "fontColor": "#6EE7A8",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_folder_scripts_open": {
       "fontCharacter": "\\e247",
       "fontColor": "#86EFAC",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_folder_data": {
       "fontCharacter": "\\e32d",
       "fontColor": "#FCD36D",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_folder_data_open": {
       "fontCharacter": "\\e247",
       "fontColor": "#FDE68A",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_folder_muted": {
       "fontCharacter": "\\e336",
       "fontColor": "#7D86BA",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_folder_muted_open": {
       "fontCharacter": "\\e247",
       "fontColor": "#98A2DB",
-      "fontId": "obsidian-violet-lucide-files"
+      "fontId": "periline-lucide-files"
     },
     "_docker": {
       "iconPath": "./icons/docker.svg"

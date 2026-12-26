@@ -1,7 +1,7 @@
 {
-	"name": "obsidian-violet-icons",
-	"displayName": "Obsidian Violet Icons",
-	"description": "Hybrid local icon theme: v1.2.0 Lucide folders & utility icons + 23 monoline brand SVGs (Docker whale, Python, TS, JS, etc.) + 154 UI product icons.",
+	"name": "periline-icons",
+	"displayName": "Periline Icons",
+	"description": "Periline hybrid icon theme: Lucide folders & utility icons + 23 monoline brand SVGs + 154 UI product icons.",
 	"publisher": "local",
 	"version": "2.1.0",
 	"engines": {
@@ -13,22 +13,22 @@
 	"contributes": {
 		"productIconThemes": [
 			{
-				"id": "obsidian-violet-icons",
-				"label": "Obsidian Violet Icons",
+				"id": "periline-icons",
+				"label": "Periline Icons",
 				"path": "./theme/product-icons.json"
 			}
 		],
 		"iconThemes": [
 			{
-				"id": "obsidian-violet-file-icons",
-				"label": "Obsidian Violet File Icons",
+				"id": "periline-file-icons",
+				"label": "Periline File Icons",
 				"path": "./theme/file-icons.json"
 			}
 		]
 	},
 	"__metadata": {
-		"installedTimestamp": 1798251795376,
+		"installedTimestamp": 1798252540463,
 		"targetPlatform": "undefined",
-		"size": 530515
+		"size": 530078
 	}
 }

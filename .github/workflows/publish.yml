@@ -55,7 +55,7 @@ jobs:
             echo "OVSX_PAT secret not set; skipping Open VSX publish."
             exit 0
           fi
-          npx --yes ovsx create-namespace TntHNguyn -p "$OVSX_PAT" || true
+          npx --yes ovsx create-namespace hntdat0805 -p "$OVSX_PAT" || true
           OUTPUT=$(npx --yes ovsx publish *.vsix -p "$OVSX_PAT" 2>&1) || STATUS=$?
           echo "$OUTPUT"
           if [ "${STATUS:-0}" -ne 0 ]; then

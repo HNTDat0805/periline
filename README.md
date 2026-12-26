@@ -1,6 +1,6 @@
 # Periline
 
-**Periline** (*Periwinkle + Line*) is an all-in-one theme extension for **Antigravity IDE**, **Visual Studio Code**, **Cursor**, and **VSCodium**. It combines a twilight slate-indigo workbench, *Shades of Purple*-inspired syntax highlighting, and a hybrid **Lucide + monoline brand SVG** icon suite — all in a single extension (`TntHNguyn.periline`).
+**Periline** (*Periwinkle + Line*) is an all-in-one theme extension for **Antigravity IDE**, **Visual Studio Code**, **Cursor**, and **VSCodium**. It combines a twilight slate-indigo workbench, *Shades of Purple*-inspired syntax highlighting, and a hybrid **Lucide + monoline brand SVG** icon suite — all in a single extension (`hntdat0805.periline`).
 
 ## What's Included
 
@@ -46,7 +46,7 @@
 
 ### From Marketplace *(after publishing)*
 1. Open **Extensions** (`Ctrl+Shift+X`).
-2. Search for **`Periline`** (`TntHNguyn.periline`) and click **Install**.
+2. Search for **`Periline`** (`hntdat0805.periline`) and click **Install**.
 3. Activate all three parts:
    - **Color Theme:** `Ctrl+Shift+P` → `Preferences: Color Theme` → **`Periline`**
    - **File Icon Theme:** `Ctrl+Shift+P` → `Preferences: File Icon Theme` → **`Periline File Icons`**
@@ -66,8 +66,8 @@ cd periline
 
 1. **Make the GitHub repo public** (recommended so Marketplace repository links resolve publicly).
 2. **Create Publisher & Personal Access Tokens:**
-   - **Open VSX** (Antigravity IDE, Cursor, VSCodium): register namespace `TntHNguyn` at [open-vsx.org](https://open-vsx.org/) and create an access token (`OVSX_PAT`).
-   - **VS Code Marketplace**: create publisher `TntHNguyn` at [marketplace.visualstudio.com/manage](https://marketplace.visualstudio.com/manage) and generate an Azure DevOps PAT with *Marketplace (Manage)* scope (`VSCE_PAT`).
+   - **Open VSX** (Antigravity IDE, Cursor, VSCodium): register namespace `hntdat0805` at [open-vsx.org](https://open-vsx.org/) and create an access token (`OVSX_PAT`).
+   - **VS Code Marketplace**: create publisher `hntdat0805` at [marketplace.visualstudio.com/manage](https://marketplace.visualstudio.com/manage) and generate an Azure DevOps PAT with *Marketplace (Manage)* scope (`VSCE_PAT`).
 3. **Publish via CLI (one-liner):**
    ```powershell
    npx --yes @vscode/vsce package --no-dependencies

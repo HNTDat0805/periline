@@ -1,0 +1,714 @@
+{
+  "fonts": [
+    {
+      "id": "obsidian-violet-lucide-files",
+      "src": [
+        {
+          "path": "./lucide.woff",
+          "format": "woff"
+        }
+      ],
+      "weight": "normal",
+      "style": "normal",
+      "size": "110%"
+    }
+  ],
+  "iconDefinitions": {
+    "_file_default": {
+      "fontCharacter": "\\e0c0",
+      "fontColor": "#B8C0EE",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_config": {
+      "fontCharacter": "\\e29a",
+      "fontColor": "#C8A6FF",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_env": {
+      "fontCharacter": "\\e4a3",
+      "fontColor": "#6EE7A8",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_git": {
+      "fontCharacter": "\\e0e2",
+      "fontColor": "#98A2DB",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_ignore": {
+      "fontCharacter": "\\e0bb",
+      "fontColor": "#98A2DB",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_yaml": {
+      "fontCharacter": "\\e408",
+      "fontColor": "#D8B4FE",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_json": {
+      "fontCharacter": "\\e36a",
+      "fontColor": "#FCD36D",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_package": {
+      "fontCharacter": "\\e129",
+      "fontColor": "#6EE7A8",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_tsconfig": {
+      "fontCharacter": "\\e36a",
+      "fontColor": "#7DD3FC",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_lock": {
+      "fontCharacter": "\\e10b",
+      "fontColor": "#FCD36D",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_notebook": {
+      "fontCharacter": "\\e05f",
+      "fontColor": "#FDC984",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_shell": {
+      "fontCharacter": "\\e20a",
+      "fontColor": "#6EE7A8",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_readme": {
+      "fontCharacter": "\\e0f9",
+      "fontColor": "#8AD4FF",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_markdown": {
+      "fontCharacter": "\\e0cc",
+      "fontColor": "#8AD4FF",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_text": {
+      "fontCharacter": "\\e0cc",
+      "fontColor": "#B8C0EE",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_license": {
+      "fontCharacter": "\\e04f",
+      "fontColor": "#FCD36D",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_database": {
+      "fontCharacter": "\\e0ad",
+      "fontColor": "#67E8F9",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_image": {
+      "fontCharacter": "\\e0f6",
+      "fontColor": "#F0ABFC",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_video": {
+      "fontCharacter": "\\e0d0",
+      "fontColor": "#FDC984",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_audio": {
+      "fontCharacter": "\\e122",
+      "fontColor": "#F0ABFC",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_font": {
+      "fontCharacter": "\\e198",
+      "fontColor": "#C4B5FD",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_pdf": {
+      "fontCharacter": "\\e0cc",
+      "fontColor": "#FF8FA3",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_table": {
+      "fontCharacter": "\\e17d",
+      "fontColor": "#6EE7A8",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_archive": {
+      "fontCharacter": "\\e30d",
+      "fontColor": "#FDC984",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_test": {
+      "fontCharacter": "\\e0d5",
+      "fontColor": "#6EE7A8",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_nix": {
+      "fontCharacter": "\\e165",
+      "fontColor": "#C4B5FD",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_code_misc": {
+      "fontCharacter": "\\e0c3",
+      "fontColor": "#A5B4FC",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_folder": {
+      "fontCharacter": "\\e0d7",
+      "fontColor": "#8E97E8",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_folder_open": {
+      "fontCharacter": "\\e247",
+      "fontColor": "#A5AEFF",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_root_folder": {
+      "fontCharacter": "\\e4c8",
+      "fontColor": "#A59CFF",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_root_folder_open": {
+      "fontCharacter": "\\e247",
+      "fontColor": "#C4B5FD",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_folder_code": {
+      "fontCharacter": "\\e5fb",
+      "fontColor": "#7DD3FC",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_folder_code_open": {
+      "fontCharacter": "\\e247",
+      "fontColor": "#93C5FD",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_folder_git": {
+      "fontCharacter": "\\e40a",
+      "fontColor": "#98A2DB",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_folder_git_open": {
+      "fontCharacter": "\\e247",
+      "fontColor": "#B8C0EE",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_folder_config": {
+      "fontCharacter": "\\e331",
+      "fontColor": "#C8A6FF",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_folder_config_open": {
+      "fontCharacter": "\\e247",
+      "fontColor": "#D8B4FE",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_folder_test": {
+      "fontCharacter": "\\e32e",
+      "fontColor": "#6EE7A8",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_folder_test_open": {
+      "fontCharacter": "\\e247",
+      "fontColor": "#86EFAC",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_folder_docs": {
+      "fontCharacter": "\\e338",
+      "fontColor": "#8AD4FF",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_folder_docs_open": {
+      "fontCharacter": "\\e247",
+      "fontColor": "#BAE6FD",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_folder_scripts": {
+      "fontCharacter": "\\e5fb",
+      "fontColor": "#6EE7A8",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_folder_scripts_open": {
+      "fontCharacter": "\\e247",
+      "fontColor": "#86EFAC",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_folder_data": {
+      "fontCharacter": "\\e32d",
+      "fontColor": "#FCD36D",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_folder_data_open": {
+      "fontCharacter": "\\e247",
+      "fontColor": "#FDE68A",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_folder_muted": {
+      "fontCharacter": "\\e336",
+      "fontColor": "#7D86BA",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_folder_muted_open": {
+      "fontCharacter": "\\e247",
+      "fontColor": "#98A2DB",
+      "fontId": "obsidian-violet-lucide-files"
+    },
+    "_docker": {
+      "iconPath": "./icons/docker.svg"
+    },
+    "_docker_compose": {
+      "iconPath": "./icons/docker-compose.svg"
+    },
+    "_docker_ignore": {
+      "iconPath": "./icons/docker-ignore.svg"
+    },
+    "_python": {
+      "iconPath": "./icons/python.svg"
+    },
+    "_ts": {
+      "iconPath": "./icons/typescript.svg"
+    },
+    "_tsx": {
+      "iconPath": "./icons/typescript-react.svg"
+    },
+    "_js": {
+      "iconPath": "./icons/javascript.svg"
+    },
+    "_jsx": {
+      "iconPath": "./icons/javascript-react.svg"
+    },
+    "_html": {
+      "iconPath": "./icons/html.svg"
+    },
+    "_css": {
+      "iconPath": "./icons/css.svg"
+    },
+    "_sass": {
+      "iconPath": "./icons/sass.svg"
+    },
+    "_svelte": {
+      "iconPath": "./icons/svelte.svg"
+    },
+    "_vue": {
+      "iconPath": "./icons/vue.svg"
+    },
+    "_tailwind": {
+      "iconPath": "./icons/tailwind.svg"
+    },
+    "_vite": {
+      "iconPath": "./icons/vite.svg"
+    },
+    "_eslint": {
+      "iconPath": "./icons/eslint.svg"
+    },
+    "_dart": {
+      "iconPath": "./icons/dart.svg"
+    },
+    "_godot": {
+      "iconPath": "./icons/godot.svg"
+    },
+    "_rust": {
+      "iconPath": "./icons/rust.svg"
+    },
+    "_go": {
+      "iconPath": "./icons/go.svg"
+    },
+    "_caddy": {
+      "iconPath": "./icons/caddy.svg"
+    },
+    "_uv": {
+      "iconPath": "./icons/uv.svg"
+    },
+    "_bun": {
+      "iconPath": "./icons/bun.svg"
+    }
+  },
+  "file": "_file_default",
+  "folder": "_folder",
+  "folderExpanded": "_folder_open",
+  "rootFolder": "_root_folder",
+  "rootFolderExpanded": "_root_folder_open",
+  "hidesExplorerArrows": false,
+  "folderNames": {
+    "src": "_folder_code",
+    "app": "_folder_code",
+    "backend": "_folder_code",
+    "frontend": "_folder_code",
+    "lib": "_folder_code",
+    "components": "_folder_code",
+    "pages": "_folder_code",
+    "routes": "_folder_code",
+    "api": "_folder_code",
+    "services": "_folder_code",
+    "core": "_folder_code",
+    "utils": "_folder_code",
+    "hooks": "_folder_code",
+    ".git": "_folder_git",
+    ".github": "_folder_git",
+    "workflows": "_folder_git",
+    "config": "_folder_config",
+    "env": "_folder_config",
+    "deploy": "_folder_config",
+    "docker": "_folder_config",
+    "gateway": "_folder_config",
+    "nginx": "_folder_config",
+    ".agents": "_folder_config",
+    ".vscode": "_folder_config",
+    "skills": "_folder_config",
+    "tests": "_folder_test",
+    "test": "_folder_test",
+    "__tests__": "_folder_test",
+    "spec": "_folder_test",
+    "docs": "_folder_docs",
+    "doc": "_folder_docs",
+    "documentation": "_folder_docs",
+    "thuyet_trinh": "_folder_docs",
+    "scripts": "_folder_scripts",
+    "bin": "_folder_scripts",
+    "tools": "_folder_scripts",
+    "data": "_folder_data",
+    "storage": "_folder_data",
+    "storage_data": "_folder_data",
+    "custom_test_storage": "_folder_data",
+    "assets": "_folder_data",
+    "public": "_folder_data",
+    "static": "_folder_data",
+    "images": "_folder_data",
+    "media": "_folder_data",
+    "node_modules": "_folder_muted",
+    ".venv": "_folder_muted",
+    "venv": "_folder_muted",
+    "__pycache__": "_folder_muted",
+    ".mypy_cache": "_folder_muted",
+    ".pytest_cache": "_folder_muted",
+    ".ruff_cache": "_folder_muted",
+    ".tanstack": "_folder_muted",
+    "dist": "_folder_muted",
+    "build": "_folder_muted"
+  },
+  "folderNamesExpanded": {
+    "src": "_folder_code_open",
+    "app": "_folder_code_open",
+    "backend": "_folder_code_open",
+    "frontend": "_folder_code_open",
+    "lib": "_folder_code_open",
+    "components": "_folder_code_open",
+    "pages": "_folder_code_open",
+    "routes": "_folder_code_open",
+    "api": "_folder_code_open",
+    "services": "_folder_code_open",
+    "core": "_folder_code_open",
+    "utils": "_folder_code_open",
+    "hooks": "_folder_code_open",
+    ".git": "_folder_git_open",
+    ".github": "_folder_git_open",
+    "workflows": "_folder_git_open",
+    "config": "_folder_config_open",
+    "env": "_folder_config_open",
+    "deploy": "_folder_config_open",
+    "docker": "_folder_config_open",
+    "gateway": "_folder_config_open",
+    "nginx": "_folder_config_open",
+    ".agents": "_folder_config_open",
+    ".vscode": "_folder_config_open",
+    "skills": "_folder_config_open",
+    "tests": "_folder_test_open",
+    "test": "_folder_test_open",
+    "__tests__": "_folder_test_open",
+    "spec": "_folder_test_open",
+    "docs": "_folder_docs_open",
+    "doc": "_folder_docs_open",
+    "documentation": "_folder_docs_open",
+    "thuyet_trinh": "_folder_docs_open",
+    "scripts": "_folder_scripts_open",
+    "bin": "_folder_scripts_open",
+    "tools": "_folder_scripts_open",
+    "data": "_folder_data_open",
+    "storage": "_folder_data_open",
+    "storage_data": "_folder_data_open",
+    "custom_test_storage": "_folder_data_open",
+    "assets": "_folder_data_open",
+    "public": "_folder_data_open",
+    "static": "_folder_data_open",
+    "images": "_folder_data_open",
+    "media": "_folder_data_open",
+    "node_modules": "_folder_muted_open",
+    ".venv": "_folder_muted_open",
+    "venv": "_folder_muted_open",
+    "__pycache__": "_folder_muted_open",
+    ".mypy_cache": "_folder_muted_open",
+    ".pytest_cache": "_folder_muted_open",
+    ".ruff_cache": "_folder_muted_open",
+    ".tanstack": "_folder_muted_open",
+    "dist": "_folder_muted_open",
+    "build": "_folder_muted_open"
+  },
+  "fileNames": {
+    "alembic.ini": "_config",
+    "pyproject.toml": "_config",
+    "caddyfile": "_caddy",
+    "makefile": "_config",
+    "pyvenv.cfg": "_config",
+    "cachedir.tag": "_config",
+    ".editorconfig": "_config",
+    ".prettierrc": "_config",
+    ".prettierrc.json": "_config",
+    ".prettierrc.js": "_config",
+    ".prettierrc.cjs": "_config",
+    ".prettierrc.mjs": "_config",
+    ".prettierrc.yaml": "_config",
+    ".prettierrc.yml": "_config",
+    "eslint.config.js": "_eslint",
+    "eslint.config.mjs": "_eslint",
+    "eslint.config.cjs": "_eslint",
+    "eslint.config.ts": "_eslint",
+    ".eslintrc": "_eslint",
+    ".eslintrc.json": "_eslint",
+    ".eslintrc.js": "_eslint",
+    "postcss.config.js": "_config",
+    "postcss.config.cjs": "_config",
+    "postcss.config.mjs": "_config",
+    "postcss.config.ts": "_config",
+    "vite.config.ts": "_vite",
+    "vite.config.js": "_vite",
+    "vite.config.mts": "_vite",
+    "vite.config.mjs": "_vite",
+    "tailwind.config.ts": "_tailwind",
+    "tailwind.config.js": "_tailwind",
+    "tailwind.config.cjs": "_tailwind",
+    "tailwind.config.mjs": "_tailwind",
+    "next.config.js": "_config",
+    "next.config.mjs": "_config",
+    "next.config.ts": "_config",
+    "dependabot.yml": "_yaml",
+    "dependabot.yaml": "_yaml",
+    ".env": "_env",
+    ".env.example": "_env",
+    ".env.local": "_env",
+    ".env.development": "_env",
+    ".env.development.local": "_env",
+    ".env.production": "_env",
+    ".env.production.local": "_env",
+    ".env.test": "_env",
+    ".env.staging": "_env",
+    ".gitignore": "_git",
+    ".gitattributes": "_git",
+    ".gitmodules": "_git",
+    ".gitkeep": "_git",
+    ".dockerignore": "_docker_ignore",
+    ".prettierignore": "_ignore",
+    ".eslintignore": "_ignore",
+    ".npmignore": "_ignore",
+    ".cursorignore": "_ignore",
+    "dockerfile": "_docker",
+    "gateway.dockerfile": "_docker",
+    "docker-compose.yml": "_docker_compose",
+    "docker-compose.yaml": "_docker_compose",
+    "docker-compose.release.yml": "_docker_compose",
+    "docker-compose.release.yaml": "_docker_compose",
+    "docker-compose.dev.yml": "_docker_compose",
+    "docker-compose.dev.yaml": "_docker_compose",
+    "docker-compose.prod.yml": "_docker_compose",
+    "docker-compose.prod.yaml": "_docker_compose",
+    "docker-compose.override.yml": "_docker_compose",
+    "docker-compose.override.yaml": "_docker_compose",
+    "compose.yml": "_docker_compose",
+    "compose.yaml": "_docker_compose",
+    "package.json": "_package",
+    "tsconfig.json": "_tsconfig",
+    "tsconfig.app.json": "_tsconfig",
+    "tsconfig.node.json": "_tsconfig",
+    "tsconfig.build.json": "_tsconfig",
+    "uv.lock": "_uv",
+    "bun.lock": "_bun",
+    "bun.lockb": "_bun",
+    "package-lock.json": "_lock",
+    "pnpm-lock.yaml": "_lock",
+    "yarn.lock": "_lock",
+    "poetry.lock": "_lock",
+    "skills-lock.json": "_lock",
+    "cargo.lock": "_lock",
+    "gemfile.lock": "_lock",
+    "pubspec.lock": "_dart",
+    "pubspec.yaml": "_dart",
+    "readme.md": "_readme",
+    "readme.txt": "_readme",
+    "readme": "_readme",
+    "license": "_license",
+    "license.md": "_license",
+    "license.txt": "_license",
+    "svelte.config.js": "_svelte",
+    "svelte.config.ts": "_svelte",
+    "conftest.py": "_test",
+    "project.godot": "_godot",
+    "flake.nix": "_nix",
+    "flake.lock": "_nix"
+  },
+  "fileExtensions": {
+    "ini": "_config",
+    "toml": "_config",
+    "cfg": "_config",
+    "conf": "_config",
+    "env": "_env",
+    "dockerignore": "_docker_ignore",
+    "gitignore": "_git",
+    "gitattributes": "_git",
+    "npmignore": "_ignore",
+    "prettierignore": "_ignore",
+    "eslintignore": "_ignore",
+    "dockerfile": "_docker",
+    "yml": "_yaml",
+    "yaml": "_yaml",
+    "xml": "_yaml",
+    "plist": "_yaml",
+    "json": "_json",
+    "jsonc": "_json",
+    "json5": "_json",
+    "lock": "_lock",
+    "ts": "_ts",
+    "tsx": "_tsx",
+    "mts": "_ts",
+    "cts": "_ts",
+    "js": "_js",
+    "jsx": "_jsx",
+    "mjs": "_js",
+    "cjs": "_js",
+    "test.ts": "_test",
+    "test.tsx": "_test",
+    "test.js": "_test",
+    "test.jsx": "_test",
+    "spec.ts": "_test",
+    "spec.tsx": "_test",
+    "spec.js": "_test",
+    "spec.jsx": "_test",
+    "py": "_python",
+    "pyi": "_python",
+    "pyc": "_python",
+    "ipynb": "_notebook",
+    "sh": "_shell",
+    "bash": "_shell",
+    "zsh": "_shell",
+    "fish": "_shell",
+    "ps1": "_shell",
+    "psm1": "_shell",
+    "bat": "_shell",
+    "cmd": "_shell",
+    "md": "_markdown",
+    "mdx": "_markdown",
+    "txt": "_text",
+    "log": "_text",
+    "tag": "_text",
+    "html": "_html",
+    "htm": "_html",
+    "css": "_css",
+    "less": "_css",
+    "scss": "_sass",
+    "sass": "_sass",
+    "svelte": "_svelte",
+    "vue": "_vue",
+    "sql": "_database",
+    "sqlite": "_database",
+    "sqlite3": "_database",
+    "db": "_database",
+    "prisma": "_database",
+    "csv": "_table",
+    "tsv": "_table",
+    "xlsx": "_table",
+    "xls": "_table",
+    "png": "_image",
+    "jpg": "_image",
+    "jpeg": "_image",
+    "gif": "_image",
+    "webp": "_image",
+    "svg": "_image",
+    "ico": "_image",
+    "bmp": "_image",
+    "mp4": "_video",
+    "webm": "_video",
+    "mov": "_video",
+    "mkv": "_video",
+    "avi": "_video",
+    "mp3": "_audio",
+    "wav": "_audio",
+    "ogg": "_audio",
+    "flac": "_audio",
+    "m4a": "_audio",
+    "woff": "_font",
+    "woff2": "_font",
+    "ttf": "_font",
+    "otf": "_font",
+    "eot": "_font",
+    "pdf": "_pdf",
+    "zip": "_archive",
+    "tar": "_archive",
+    "gz": "_archive",
+    "tgz": "_archive",
+    "7z": "_archive",
+    "rar": "_archive",
+    "vsix": "_archive",
+    "gd": "_godot",
+    "tscn": "_godot",
+    "tres": "_godot",
+    "dart": "_dart",
+    "rs": "_rust",
+    "go": "_go",
+    "nix": "_nix",
+    "c": "_code_misc",
+    "cpp": "_code_misc",
+    "h": "_code_misc",
+    "hpp": "_code_misc",
+    "java": "_code_misc",
+    "cs": "_code_misc",
+    "php": "_code_misc",
+    "rb": "_code_misc",
+    "kt": "_code_misc",
+    "swift": "_code_misc",
+    "lua": "_code_misc"
+  },
+  "languageIds": {
+    "ini": "_config",
+    "toml": "_config",
+    "properties": "_config",
+    "dotenv": "_env",
+    "ignore": "_ignore",
+    "git-commit": "_git",
+    "git-rebase": "_git",
+    "dockerfile": "_docker",
+    "dockercompose": "_docker_compose",
+    "yaml": "_yaml",
+    "xml": "_yaml",
+    "json": "_json",
+    "jsonc": "_json",
+    "typescript": "_ts",
+    "typescriptreact": "_tsx",
+    "javascript": "_js",
+    "javascriptreact": "_jsx",
+    "python": "_python",
+    "shellscript": "_shell",
+    "powershell": "_shell",
+    "bat": "_shell",
+    "markdown": "_markdown",
+    "mdx": "_markdown",
+    "plaintext": "_text",
+    "log": "_text",
+    "html": "_html",
+    "css": "_css",
+    "less": "_css",
+    "scss": "_sass",
+    "sass": "_sass",
+    "svelte": "_svelte",
+    "vue": "_vue",
+    "sql": "_database",
+    "prisma": "_database",
+    "dart": "_dart",
+    "gdscript": "_godot",
+    "rust": "_rust",
+    "go": "_go",
+    "nix": "_nix",
+    "c": "_code_misc",
+    "cpp": "_code_misc",
+    "java": "_code_misc",
+    "csharp": "_code_misc",
+    "php": "_code_misc",
+    "ruby": "_code_misc",
+    "kotlin": "_code_misc",
+    "swift": "_code_misc",
+    "lua": "_code_misc"
+  }
+}

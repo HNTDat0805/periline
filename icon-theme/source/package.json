@@ -1,0 +1,34 @@
+{
+	"name": "obsidian-violet-icons",
+	"displayName": "Obsidian Violet Icons",
+	"description": "Hybrid local icon theme: v1.2.0 Lucide folders & utility icons + 23 monoline brand SVGs (Docker whale, Python, TS, JS, etc.) + 154 UI product icons.",
+	"publisher": "local",
+	"version": "2.1.0",
+	"engines": {
+		"vscode": "^1.60.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"contributes": {
+		"productIconThemes": [
+			{
+				"id": "obsidian-violet-icons",
+				"label": "Obsidian Violet Icons",
+				"path": "./theme/product-icons.json"
+			}
+		],
+		"iconThemes": [
+			{
+				"id": "obsidian-violet-file-icons",
+				"label": "Obsidian Violet File Icons",
+				"path": "./theme/file-icons.json"
+			}
+		]
+	},
+	"__metadata": {
+		"installedTimestamp": 1798251795376,
+		"targetPlatform": "undefined",
+		"size": 530515
+	}
+}

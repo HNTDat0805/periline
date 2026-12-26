@@ -1,0 +1,480 @@
+{
+  "fonts": [
+    {
+      "id": "obsidian-violet-lucide",
+      "src": [
+        {
+          "path": "./lucide.woff",
+          "format": "woff"
+        }
+      ],
+      "weight": "normal",
+      "style": "normal",
+      "size": "94%"
+    }
+  ],
+  "iconDefinitions": {
+    "explorer-view-icon": {
+      "fontCharacter": "\\e0cf"
+    },
+    "search-view-icon": {
+      "fontCharacter": "\\e151"
+    },
+    "source-control-view-icon": {
+      "fontCharacter": "\\e0e2"
+    },
+    "run-view-icon": {
+      "fontCharacter": "\\e13c"
+    },
+    "extensions-view-icon": {
+      "fontCharacter": "\\e0ff"
+    },
+    "testing-view-icon": {
+      "fontCharacter": "\\e0d5"
+    },
+    "remote-explorer-view-icon": {
+      "fontCharacter": "\\e11d"
+    },
+    "comments-view-icon": {
+      "fontCharacter": "\\e117"
+    },
+    "accounts-view-bar-icon": {
+      "fontCharacter": "\\e462"
+    },
+    "settings-view-bar-icon": {
+      "fontCharacter": "\\e154"
+    },
+    "files": {
+      "fontCharacter": "\\e0cf"
+    },
+    "file": {
+      "fontCharacter": "\\e0c0"
+    },
+    "new-file": {
+      "fontCharacter": "\\e0c9"
+    },
+    "new-folder": {
+      "fontCharacter": "\\e0d9"
+    },
+    "folder": {
+      "fontCharacter": "\\e0d7"
+    },
+    "folder-opened": {
+      "fontCharacter": "\\e247"
+    },
+    "search": {
+      "fontCharacter": "\\e151"
+    },
+    "replace": {
+      "fontCharacter": "\\e3db"
+    },
+    "replace-all": {
+      "fontCharacter": "\\e3dc"
+    },
+    "case-sensitive": {
+      "fontCharacter": "\\e3d9"
+    },
+    "whole-word": {
+      "fontCharacter": "\\e3df"
+    },
+    "regex": {
+      "fontCharacter": "\\e1fc"
+    },
+    "refresh": {
+      "fontCharacter": "\\e145"
+    },
+    "collapse-all": {
+      "fontCharacter": "\\e3fc"
+    },
+    "expand-all": {
+      "fontCharacter": "\\e211"
+    },
+    "close": {
+      "fontCharacter": "\\e1b2"
+    },
+    "close-all": {
+      "fontCharacter": "\\e084"
+    },
+    "add": {
+      "fontCharacter": "\\e13d"
+    },
+    "plus": {
+      "fontCharacter": "\\e13d"
+    },
+    "dash": {
+      "fontCharacter": "\\e11c"
+    },
+    "check": {
+      "fontCharacter": "\\e06c"
+    },
+    "check-all": {
+      "fontCharacter": "\\e38e"
+    },
+    "clear-all": {
+      "fontCharacter": "\\e240"
+    },
+    "ellipsis": {
+      "fontCharacter": "\\e0b6"
+    },
+    "kebab-vertical": {
+      "fontCharacter": "\\e0b7"
+    },
+    "menu": {
+      "fontCharacter": "\\e115"
+    },
+    "chevron-right": {
+      "fontCharacter": "\\e06f"
+    },
+    "chevron-down": {
+      "fontCharacter": "\\e06d"
+    },
+    "chevron-left": {
+      "fontCharacter": "\\e06e"
+    },
+    "chevron-up": {
+      "fontCharacter": "\\e070"
+    },
+    "arrow-left": {
+      "fontCharacter": "\\e048"
+    },
+    "arrow-right": {
+      "fontCharacter": "\\e049"
+    },
+    "arrow-up": {
+      "fontCharacter": "\\e04a"
+    },
+    "arrow-down": {
+      "fontCharacter": "\\e042"
+    },
+    "arrow-both": {
+      "fontCharacter": "\\e1c6"
+    },
+    "arrow-swap": {
+      "fontCharacter": "\\e24a"
+    },
+    "layout": {
+      "fontCharacter": "\\e470"
+    },
+    "layout-sidebar-left": {
+      "fontCharacter": "\\e12a"
+    },
+    "layout-sidebar-left-off": {
+      "fontCharacter": "\\e21c"
+    },
+    "layout-sidebar-right": {
+      "fontCharacter": "\\e431"
+    },
+    "layout-sidebar-right-off": {
+      "fontCharacter": "\\e432"
+    },
+    "layout-panel": {
+      "fontCharacter": "\\e42c"
+    },
+    "layout-panel-off": {
+      "fontCharacter": "\\e42d"
+    },
+    "split-horizontal": {
+      "fontCharacter": "\\e098"
+    },
+    "split-vertical": {
+      "fontCharacter": "\\e439"
+    },
+    "chrome-minimize": {
+      "fontCharacter": "\\e11c"
+    },
+    "chrome-maximize": {
+      "fontCharacter": "\\e167"
+    },
+    "chrome-restore": {
+      "fontCharacter": "\\e09e"
+    },
+    "chrome-close": {
+      "fontCharacter": "\\e1b2"
+    },
+    "pin": {
+      "fontCharacter": "\\e259"
+    },
+    "pinned": {
+      "fontCharacter": "\\e259"
+    },
+    "screen-full": {
+      "fontCharacter": "\\e112"
+    },
+    "screen-normal": {
+      "fontCharacter": "\\e11a"
+    },
+    "source-control": {
+      "fontCharacter": "\\e0e2"
+    },
+    "git-branch": {
+      "fontCharacter": "\\e0e2"
+    },
+    "git-commit": {
+      "fontCharacter": "\\e0e3"
+    },
+    "git-compare": {
+      "fontCharacter": "\\e553"
+    },
+    "git-merge": {
+      "fontCharacter": "\\e0e4"
+    },
+    "git-pull-request": {
+      "fontCharacter": "\\e0e5"
+    },
+    "diff": {
+      "fontCharacter": "\\e317"
+    },
+    "sync": {
+      "fontCharacter": "\\e145"
+    },
+    "cloud-upload": {
+      "fontCharacter": "\\e091"
+    },
+    "cloud-download": {
+      "fontCharacter": "\\e089"
+    },
+    "discard": {
+      "fontCharacter": "\\e2a1"
+    },
+    "history": {
+      "fontCharacter": "\\e1f5"
+    },
+    "terminal": {
+      "fontCharacter": "\\e181"
+    },
+    "debug": {
+      "fontCharacter": "\\e20c"
+    },
+    "debug-alt": {
+      "fontCharacter": "\\e50e"
+    },
+    "debug-start": {
+      "fontCharacter": "\\e13c"
+    },
+    "debug-pause": {
+      "fontCharacter": "\\e12e"
+    },
+    "debug-stop": {
+      "fontCharacter": "\\e167"
+    },
+    "debug-restart": {
+      "fontCharacter": "\\e148"
+    },
+    "debug-step-over": {
+      "fontCharacter": "\\e450"
+    },
+    "debug-step-into": {
+      "fontCharacter": "\\e455"
+    },
+    "debug-step-out": {
+      "fontCharacter": "\\e45a"
+    },
+    "debug-continue": {
+      "fontCharacter": "\\e3ea"
+    },
+    "play": {
+      "fontCharacter": "\\e13c"
+    },
+    "run": {
+      "fontCharacter": "\\e13c"
+    },
+    "error": {
+      "fontCharacter": "\\e084"
+    },
+    "warning": {
+      "fontCharacter": "\\e193"
+    },
+    "info": {
+      "fontCharacter": "\\e0f9"
+    },
+    "bell": {
+      "fontCharacter": "\\e059"
+    },
+    "bell-dot": {
+      "fontCharacter": "\\e42b"
+    },
+    "shield": {
+      "fontCharacter": "\\e158"
+    },
+    "lock": {
+      "fontCharacter": "\\e10b"
+    },
+    "unlock": {
+      "fontCharacter": "\\e10c"
+    },
+    "eye": {
+      "fontCharacter": "\\e0ba"
+    },
+    "eye-closed": {
+      "fontCharacter": "\\e0bb"
+    },
+    "trash": {
+      "fontCharacter": "\\e18e"
+    },
+    "edit": {
+      "fontCharacter": "\\e1f9"
+    },
+    "copy": {
+      "fontCharacter": "\\e09e"
+    },
+    "save": {
+      "fontCharacter": "\\e14d"
+    },
+    "save-all": {
+      "fontCharacter": "\\e40f"
+    },
+    "filter": {
+      "fontCharacter": "\\e0dc"
+    },
+    "list-filter": {
+      "fontCharacter": "\\e460"
+    },
+    "list-tree": {
+      "fontCharacter": "\\e408"
+    },
+    "list-flat": {
+      "fontCharacter": "\\e106"
+    },
+    "sparkle": {
+      "fontCharacter": "\\e47e"
+    },
+    "wand": {
+      "fontCharacter": "\\e357"
+    },
+    "zap": {
+      "fontCharacter": "\\e1b4"
+    },
+    "flame": {
+      "fontCharacter": "\\e0d2"
+    },
+    "star-empty": {
+      "fontCharacter": "\\e176"
+    },
+    "star-full": {
+      "fontCharacter": "\\e176"
+    },
+    "heart": {
+      "fontCharacter": "\\e0f2"
+    },
+    "home": {
+      "fontCharacter": "\\e0f5"
+    },
+    "globe": {
+      "fontCharacter": "\\e0e8"
+    },
+    "link": {
+      "fontCharacter": "\\e102"
+    },
+    "external-link": {
+      "fontCharacter": "\\e0b9"
+    },
+    "book": {
+      "fontCharacter": "\\e05e"
+    },
+    "bookmark": {
+      "fontCharacter": "\\e060"
+    },
+    "tag": {
+      "fontCharacter": "\\e17f"
+    },
+    "package": {
+      "fontCharacter": "\\e129"
+    },
+    "extensions": {
+      "fontCharacter": "\\e0ff"
+    },
+    "gear": {
+      "fontCharacter": "\\e154"
+    },
+    "settings-gear": {
+      "fontCharacter": "\\e154"
+    },
+    "account": {
+      "fontCharacter": "\\e462"
+    },
+    "person": {
+      "fontCharacter": "\\e19f"
+    },
+    "comment": {
+      "fontCharacter": "\\e117"
+    },
+    "comment-discussion": {
+      "fontCharacter": "\\e40d"
+    },
+    "feedback": {
+      "fontCharacter": "\\e56f"
+    },
+    "question": {
+      "fontCharacter": "\\e082"
+    },
+    "lightbulb": {
+      "fontCharacter": "\\e1c2"
+    },
+    "rocket": {
+      "fontCharacter": "\\e286"
+    },
+    "beaker": {
+      "fontCharacter": "\\e0d5"
+    },
+    "database": {
+      "fontCharacter": "\\e0ad"
+    },
+    "server": {
+      "fontCharacter": "\\e153"
+    },
+    "radio-tower": {
+      "fontCharacter": "\\e404"
+    },
+    "vm": {
+      "fontCharacter": "\\e11d"
+    },
+    "plug": {
+      "fontCharacter": "\\e37f"
+    },
+    "pass": {
+      "fontCharacter": "\\e226"
+    },
+    "pass-filled": {
+      "fontCharacter": "\\e07c"
+    },
+    "circle-filled": {
+      "fontCharacter": "\\e076"
+    },
+    "circle-outline": {
+      "fontCharacter": "\\e076"
+    },
+    "wrench": {
+      "fontCharacter": "\\e1b1"
+    },
+    "tools": {
+      "fontCharacter": "\\e1b1"
+    },
+    "zoom-in": {
+      "fontCharacter": "\\e1b6"
+    },
+    "zoom-out": {
+      "fontCharacter": "\\e1b7"
+    },
+    "go-to-file": {
+      "fontCharacter": "\\e0cb"
+    },
+    "references": {
+      "fontCharacter": "\\e324"
+    },
+    "output": {
+      "fontCharacter": "\\e45f"
+    },
+    "problems-view-icon": {
+      "fontCharacter": "\\e193"
+    },
+    "output-view-icon": {
+      "fontCharacter": "\\e45f"
+    },
+    "terminal-view-icon": {
+      "fontCharacter": "\\e181"
+    },
+    "debug-console-view-icon": {
+      "fontCharacter": "\\e20a"
+    }
+  }
+}

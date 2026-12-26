@@ -33,19 +33,24 @@ jobs:
           name: periline-vsix
           path: "*.vsix"
 
+  # Open VSX (Antigravity IDE, Cursor, VSCodium) keeps the original extension ID
+  # `hntdat0805.periline`, so the package name is overridden for this build only.
   publish-ovsx:
     needs: package
     runs-on: ubuntu-latest
     steps:
-      - name: Download VSIX artifact
-        uses: actions/download-artifact@v4
-        with:
-          name: periline-vsix
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: "20"
+
+      - name: Package VSIX for Open VSX (ID hntdat0805.periline)
+        run: |
+          node -e "const fs=require('fs');const p=JSON.parse(fs.readFileSync('package.json','utf8'));p.name='periline';fs.writeFileSync('package.json',JSON.stringify(p,null,2)+'\n');"
+          npx --yes @vscode/vsce package --no-dependencies
 
       - name: Publish to Open VSX
         env:
@@ -55,8 +60,7 @@ jobs:
             echo "OVSX_PAT secret not set; skipping Open VSX publish."
             exit 0
           fi
-          npx --yes ovsx create-namespace hntdat0805 -p "$OVSX_PAT" || true
-          OUTPUT=$(npx --yes ovsx publish *.vsix -p "$OVSX_PAT" 2>&1) || STATUS=$?
+          OUTPUT=$(npx --yes ovsx publish periline-*.vsix -p "$OVSX_PAT" 2>&1) || STATUS=$?
           echo "$OUTPUT"
           if [ "${STATUS:-0}" -ne 0 ]; then
             if echo "$OUTPUT" | grep -qi "already published"; then

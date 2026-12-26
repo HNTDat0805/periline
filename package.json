@@ -2,7 +2,7 @@
   "name": "periline",
   "displayName": "Periline",
   "description": "Periwinkle twilight-indigo dark theme, vibrant Shades of Purple syntax palette, and hybrid Lucide + monoline brand icons in one package.",
-  "publisher": "hntdat0805",
+  "publisher": "TntHNguyn",
   "version": "1.0.0",
   "license": "MIT",
   "icon": "assets/icon.png",
@@ -66,3 +66,4 @@
     ]
   }
 }
+
